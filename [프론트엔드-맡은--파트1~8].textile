@@ -1,0 +1,47 @@
+[프론트 엔드 개발자 로드맵 목차]
+
+1.INTERNET 인터넷 
+* 작동 원리 : 인터넷은 어떻게 작동 될까요?
+* HTTP : HTTP 부분은 무엇일까요?
+* 브라우저 : 브라우저의 동작 원리
+* DNS : DNS의 작동 원리
+* 도메인 네임 : 도메인 네임은 무엇일까요?
+
+2. html
+* 기초 배우기
+* 의미 론적 HTML : 의미론적인 HTML 작성
+* 폼과 유효성 검사 : 폼과 유효성 검사
+* 모범과 모범 사례 : 모범과 모범 사례
+* 접근성 : 접근성
+* SEO : 기본 SEO
+
+3. css
+* css:기초 배우기
+* css 레이아웃: 레이아웃 만들 종류 
+* CSS 반응형 디자인과 미디어쿼리 : 반응형 디자인 및 미디어 쿼리
+
+4.자바 스크립트
+구문과 기본 문법 : 구문 (Syntax)과 기본 문법
+* DOM 조작 : DOM 조작 방법 배우기
+* Fetch API / Ajax (XHR) : Fetch API / Ajax (XHR) 배우기
+* 모듈러 JavaScript와 ES6 + : 모듈러 JavaScript와 ES6 + 배우기
+* 개념 이해 : 개념 이해하기 [호이 스팅, 이벤트 버블 링, 스코프 강화 타입, Shadow DOM, strict]
+
+5.버전관리
+* Git : Git 기본 사용법
+* 저장소 호스팅 서비스 : 계정 생성 및 깃 허브 사용 방법 배우기 • GitHub • Gitlab • Bitbucket
+
+6.웹 보안 지식
+* HTTPS
+* CORS
+* 컨텐츠 보안 정책
+* OWASP 보안 기능
+
+7.패키지 매니저
+npm
+yarn
+
+8.css 구조
+* bem
+* oocs
+* smacss
